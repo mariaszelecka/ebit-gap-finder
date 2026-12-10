@@ -1,0 +1,586 @@
+{
+  "budget_forecast": [
+    {
+      "period": "2026-Q3",
+      "line": "Revenue",
+      "budget_chf": "850000",
+      "forecast_submission_chf": "840000",
+      "actual_py_same_quarter_chf": "825000",
+      "actual_previous_quarter_chf": "840000"
+    },
+    {
+      "period": "2026-Q3",
+      "line": "Direct costs",
+      "budget_chf": "480000",
+      "forecast_submission_chf": "500000",
+      "actual_py_same_quarter_chf": "467000",
+      "actual_previous_quarter_chf": "484000"
+    },
+    {
+      "period": "2026-Q3",
+      "line": "Opex",
+      "budget_chf": "80000",
+      "forecast_submission_chf": "80000",
+      "actual_py_same_quarter_chf": "78000",
+      "actual_previous_quarter_chf": "79000"
+    },
+    {
+      "period": "2026-Q3",
+      "line": "EBIT",
+      "budget_chf": "290000",
+      "forecast_submission_chf": "260000",
+      "actual_py_same_quarter_chf": "280000",
+      "actual_previous_quarter_chf": "277000"
+    },
+    {
+      "period": "2025-Q3",
+      "line": "Revenue",
+      "budget_chf": "830000",
+      "forecast_submission_chf": "820000",
+      "actual_py_same_quarter_chf": "",
+      "actual_previous_quarter_chf": ""
+    },
+    {
+      "period": "2025-Q3",
+      "line": "Direct costs",
+      "budget_chf": "470000",
+      "forecast_submission_chf": "465000",
+      "actual_py_same_quarter_chf": "",
+      "actual_previous_quarter_chf": ""
+    },
+    {
+      "period": "2025-Q3",
+      "line": "Opex",
+      "budget_chf": "78000",
+      "forecast_submission_chf": "78000",
+      "actual_py_same_quarter_chf": "",
+      "actual_previous_quarter_chf": ""
+    },
+    {
+      "period": "2025-Q3",
+      "line": "EBIT",
+      "budget_chf": "282000",
+      "forecast_submission_chf": "277000",
+      "actual_py_same_quarter_chf": "",
+      "actual_previous_quarter_chf": ""
+    }
+  ],
+  "crm_contracts": [
+    {
+      "contract_id": "K01",
+      "customer": "Alpha Logistik AG",
+      "service": "SaaS platform",
+      "start_date": "2024-01-01",
+      "end_date": "2027-12-31",
+      "quarterly_fee_chf": "120000",
+      "billing": "quarterly",
+      "last_change": "",
+      "last_change_date": "",
+      "sla_availability_committed_pct": "99.5",
+      "sla_availability_actual_q3_pct": "99.8",
+      "sla_penalty_pct_of_fee": "10",
+      "status": "active"
+    },
+    {
+      "contract_id": "K02",
+      "customer": "Beta Retail AG",
+      "service": "SaaS platform",
+      "start_date": "2023-07-01",
+      "end_date": "2027-06-30",
+      "quarterly_fee_chf": "170000",
+      "billing": "quarterly",
+      "last_change": "Price renegotiated from 200000 to 170000 per quarter",
+      "last_change_date": "2026-07-01",
+      "sla_availability_committed_pct": "99.5",
+      "sla_availability_actual_q3_pct": "99.7",
+      "sla_penalty_pct_of_fee": "10",
+      "status": "active"
+    },
+    {
+      "contract_id": "K03",
+      "customer": "Gamma Versicherung AG",
+      "service": "Data services",
+      "start_date": "2025-01-01",
+      "end_date": "2027-12-31",
+      "quarterly_fee_chf": "90000",
+      "billing": "annual in December",
+      "last_change": "",
+      "last_change_date": "",
+      "sla_availability_committed_pct": "99.0",
+      "sla_availability_actual_q3_pct": "99.4",
+      "sla_penalty_pct_of_fee": "5",
+      "status": "active"
+    },
+    {
+      "contract_id": "K04",
+      "customer": "Delta Bank AG",
+      "service": "Managed services",
+      "start_date": "2024-07-01",
+      "end_date": "2027-06-30",
+      "quarterly_fee_chf": "105000",
+      "billing": "quarterly",
+      "last_change": "Renewed for 12 months, price +5% (from 100000)",
+      "last_change_date": "2026-06-20",
+      "sla_availability_committed_pct": "99.5",
+      "sla_availability_actual_q3_pct": "99.6",
+      "sla_penalty_pct_of_fee": "10",
+      "status": "active"
+    },
+    {
+      "contract_id": "K05",
+      "customer": "Epsilon Pharma AG",
+      "service": "SaaS platform",
+      "start_date": "2024-04-01",
+      "end_date": "2027-03-31",
+      "quarterly_fee_chf": "150000",
+      "billing": "quarterly",
+      "last_change": "",
+      "last_change_date": "",
+      "sla_availability_committed_pct": "99.5",
+      "sla_availability_actual_q3_pct": "98.9",
+      "sla_penalty_pct_of_fee": "10",
+      "status": "active"
+    },
+    {
+      "contract_id": "K06",
+      "customer": "Zeta Energie AG",
+      "service": "Data services",
+      "start_date": "2026-07-01",
+      "end_date": "2028-06-30",
+      "quarterly_fee_chf": "60000",
+      "billing": "quarterly",
+      "last_change": "New contract signed",
+      "last_change_date": "2026-06-15",
+      "sla_availability_committed_pct": "99.0",
+      "sla_availability_actual_q3_pct": "99.5",
+      "sla_penalty_pct_of_fee": "5",
+      "status": "active"
+    },
+    {
+      "contract_id": "K07",
+      "customer": "Eta Hotels AG",
+      "service": "Managed services",
+      "start_date": "2023-07-01",
+      "end_date": "2026-06-30",
+      "quarterly_fee_chf": "50000",
+      "billing": "quarterly",
+      "last_change": "Not renewed",
+      "last_change_date": "2026-06-30",
+      "sla_availability_committed_pct": "99.0",
+      "sla_availability_actual_q3_pct": "",
+      "sla_penalty_pct_of_fee": "5",
+      "status": "ended"
+    },
+    {
+      "contract_id": "K08",
+      "customer": "Theta Industrie AG",
+      "service": "SaaS platform",
+      "start_date": "2024-01-01",
+      "end_date": "2027-12-31",
+      "quarterly_fee_chf": "130000",
+      "billing": "quarterly",
+      "last_change": "",
+      "last_change_date": "",
+      "sla_availability_committed_pct": "99.5",
+      "sla_availability_actual_q3_pct": "99.6",
+      "sla_penalty_pct_of_fee": "10",
+      "status": "active"
+    }
+  ],
+  "direct_costs": [
+    {
+      "period": "2025-Q3",
+      "contract_id": "K01",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "66000"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K01",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "69000"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K01",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "70000"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K02",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "115000"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K02",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "118000"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K02",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "120000"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K03",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "38000"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K03",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "40000"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K03",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "40000"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K04",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "52000"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K04",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "54000"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K04",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "55000"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K05",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "86000"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K05",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "89000"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K05",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "90000"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K06",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "30000"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K07",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "30000"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K07",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "30000"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K08",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "80000"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K08",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "84000"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K08",
+      "cost_type": "Hosting and delivery staff",
+      "amount_chf": "110000"
+    }
+  ],
+  "erp_contracts": [
+    {
+      "contract_id": "K01",
+      "customer": "Alpha Logistik AG",
+      "start_date": "2024-01-01",
+      "end_date": "2027-12-31",
+      "quarterly_fee_chf": "120000",
+      "billing": "quarterly",
+      "status": "active"
+    },
+    {
+      "contract_id": "K02",
+      "customer": "Beta Retail AG",
+      "start_date": "2023-07-01",
+      "end_date": "2027-06-30",
+      "quarterly_fee_chf": "200000",
+      "billing": "quarterly",
+      "status": "active"
+    },
+    {
+      "contract_id": "K03",
+      "customer": "Gamma Versicherung AG",
+      "start_date": "2025-01-01",
+      "end_date": "2027-12-31",
+      "quarterly_fee_chf": "90000",
+      "billing": "annual in December",
+      "status": "active"
+    },
+    {
+      "contract_id": "K04",
+      "customer": "Delta Bank AG",
+      "start_date": "2024-07-01",
+      "end_date": "2026-06-30",
+      "quarterly_fee_chf": "100000",
+      "billing": "quarterly",
+      "status": "ended"
+    },
+    {
+      "contract_id": "K05",
+      "customer": "Epsilon Pharma AG",
+      "start_date": "2024-04-01",
+      "end_date": "2027-03-31",
+      "quarterly_fee_chf": "150000",
+      "billing": "quarterly",
+      "status": "active"
+    },
+    {
+      "contract_id": "K07",
+      "customer": "Eta Hotels AG",
+      "start_date": "2023-07-01",
+      "end_date": "2026-06-30",
+      "quarterly_fee_chf": "50000",
+      "billing": "quarterly",
+      "status": "ended"
+    },
+    {
+      "contract_id": "K08",
+      "customer": "Theta Industrie AG",
+      "start_date": "2024-01-01",
+      "end_date": "2027-12-31",
+      "quarterly_fee_chf": "130000",
+      "billing": "quarterly",
+      "status": "active"
+    }
+  ],
+  "ledger_revenue": [
+    {
+      "period": "2025-Q3",
+      "contract_id": "K01",
+      "doc_type": "invoice",
+      "doc_id": "INV-2025-Q3-K01",
+      "date": "2025-07-05",
+      "amount_chf": "115000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K02",
+      "doc_type": "invoice",
+      "doc_id": "INV-2025-Q3-K02",
+      "date": "2025-07-05",
+      "amount_chf": "200000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K04",
+      "doc_type": "invoice",
+      "doc_id": "INV-2025-Q3-K04",
+      "date": "2025-07-05",
+      "amount_chf": "100000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K05",
+      "doc_type": "invoice",
+      "doc_id": "INV-2025-Q3-K05",
+      "date": "2025-07-05",
+      "amount_chf": "145000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K07",
+      "doc_type": "invoice",
+      "doc_id": "INV-2025-Q3-K07",
+      "date": "2025-07-05",
+      "amount_chf": "50000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K08",
+      "doc_type": "invoice",
+      "doc_id": "INV-2025-Q3-K08",
+      "date": "2025-07-05",
+      "amount_chf": "125000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2025-Q3",
+      "contract_id": "K03",
+      "doc_type": "accrual",
+      "doc_id": "ACR-2025-Q3-K03",
+      "date": "2025-09-30",
+      "amount_chf": "90000",
+      "description": "Accrual, annual billing in December"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K01",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q2-K01",
+      "date": "2026-04-05",
+      "amount_chf": "120000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K02",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q2-K02",
+      "date": "2026-04-05",
+      "amount_chf": "200000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K04",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q2-K04",
+      "date": "2026-04-05",
+      "amount_chf": "100000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K05",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q2-K05",
+      "date": "2026-04-05",
+      "amount_chf": "150000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K07",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q2-K07",
+      "date": "2026-04-05",
+      "amount_chf": "50000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K08",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q2-K08",
+      "date": "2026-04-05",
+      "amount_chf": "130000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q2",
+      "contract_id": "K03",
+      "doc_type": "accrual",
+      "doc_id": "ACR-2026-Q2-K03",
+      "date": "2026-06-30",
+      "amount_chf": "90000",
+      "description": "Accrual, annual billing in December"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K01",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q3-K01",
+      "date": "2026-07-05",
+      "amount_chf": "120000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K02",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q3-K02",
+      "date": "2026-07-05",
+      "amount_chf": "200000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K05",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q3-K05",
+      "date": "2026-07-05",
+      "amount_chf": "150000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K08",
+      "doc_type": "invoice",
+      "doc_id": "INV-2026-Q3-K08",
+      "date": "2026-07-05",
+      "amount_chf": "130000",
+      "description": "Quarterly fee"
+    },
+    {
+      "period": "2026-Q3",
+      "contract_id": "K07",
+      "doc_type": "accrual",
+      "doc_id": "ACR-2026-Q3-K07",
+      "date": "2026-09-30",
+      "amount_chf": "50000",
+      "description": "Quarterly accrual (recurring template)"
+    }
+  ],
+  "market_benchmarks": [
+    {
+      "indicator": "Cloud hosting price change YoY",
+      "value": "8",
+      "unit": "%",
+      "source": "Sample market research (illustrative)",
+      "note": "Supports higher hosting costs"
+    },
+    {
+      "indicator": "Swiss IT salary growth 2026",
+      "value": "2",
+      "unit": "%",
+      "source": "Sample market research (illustrative)",
+      "note": "Normal staff cost increase"
+    },
+    {
+      "indicator": "SaaS peer median gross margin",
+      "value": "70",
+      "unit": "%",
+      "source": "Sample market research (illustrative)",
+      "note": "Margin benchmark per contract"
+    },
+    {
+      "indicator": "Swiss inflation YoY",
+      "value": "0.5",
+      "unit": "%",
+      "source": "Sample market research (illustrative)",
+      "note": "Price escalation reference"
+    }
+  ]
+}
