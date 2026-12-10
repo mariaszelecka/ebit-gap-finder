@@ -2,7 +2,7 @@
 
 ### Finds the revenue and margin gaps between a company's contracts and its books, and shows how much of the forecast EBIT is still reachable this quarter.
 
-EBIT Gap Finder is a one-page web app for controllers and CFOs at quarter close. It compares contracts in the sales system (CRM) with what finance set up for billing (ERP), what was invoiced or accrued, and what each contract cost, then lists every gap in CHF with the action that still fixes it before the quarter closes. Maria Szelecka built it together with a finance expert in a 2-hour build window at the Light × Lovable × Google Finance Hackathon in Zürich (9 December 2026), where it won. All data in the app is made up.
+EBIT Gap Finder is a one-page web app for controllers and CFOs at quarter close. It compares contracts in the sales system (CRM) with what finance set up for billing (ERP), what was invoiced or accrued, and what each contract cost, then lists every gap in CHF with the action that still fixes it before the quarter closes. It was built in a team of two, a finance expert and an AI product expert (Maria Szelecka), in a 2-hour build window at the Light × Lovable × Google Finance Hackathon in Zürich (9.12.2026), where it won 1st prize. All data in the app is made up.
 
 **[Open the live app](https://ebit-gap-finder.lovable.app/)**
 
